@@ -1,8 +1,8 @@
 :root {
-  --color-primary: #2faffe;
-  --color-secondary: #49dff3;
+  --color-primary: rgb(248, 248, 248);
+  --color-secondary: rgb(253, 253, 253);
   /* --color-yellow: #fafafa; */
-  --border-color: #eeeeee;
+  --border-color: #ededed;
   --dark-text: #000000;
   --light-text: #a4a4a4;
   --selected-chat: #faf8f1;
@@ -34,7 +34,7 @@
   --other-profile-sidebar: #242424;
   --pdf-bg: #4a4a4a;
   --attachfile-icon-bg: #444444;
-  --attachfile-icon-color: #2faffe;
+  --attachfile-icon-color: white;
   --pin-messagelist-header: #313131;
   --pin-messagelist: #313131;
 }

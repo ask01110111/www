@@ -68,7 +68,7 @@ const Countdown: React.FC<CountdownProps> = ({ time, onReset }) => {
           }
           resendOtp();
         }}
-        className="ml-auto mr-3 w-fit cursor-pointer text-[#FBCA16]"
+        className="ml-auto mr-3 w-fit cursor-pointer text-[#1EAFFE]"
       >
         Resend OTP
       </div>

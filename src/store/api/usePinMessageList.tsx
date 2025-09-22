@@ -16,7 +16,7 @@ export const usePinMessageList = () => {
     ["pin-message-list", currentConversationData.conversation_id],
     async () => {
       const response = await axios.post<PinMessageListRes>(
-        `${import.meta.env.VITE_API_URL}/pin-message-list`,
+        `${import.meta.env.VITE_API_URL}pin-message-list`,
         { conversation_id: currentConversationData.conversation_id },
         {
           headers: {

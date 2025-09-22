@@ -44,7 +44,7 @@ export const usePeer = () => {
     }
 
     peerInstance = new Peer(undefined, {
-      host: "/", //import.meta.env.VITE_SOCKET_URL
+      host: "peer.akshar.app", //import.meta.env.VITE_SOCKET_URL
       port: PEER_PORT,
     });
     // peerInstance = new Peer("", {

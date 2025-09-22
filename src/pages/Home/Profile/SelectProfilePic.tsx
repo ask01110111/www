@@ -62,11 +62,11 @@ export default function SelectProfilePic() {
             <SelectAvtar />
 
             <div className="flex items-center justify-center space-x-4">
-              <div className="h-0.5 w-28 bg-gradient-to-r from-[#FCC604] to-[#FCC604]"></div>
+              <div className="h-0.5 w-28 bg-gradient-to-r from-[#1EAFFE] to-[#1EAFFE]"></div>
               <span className="font-medium text-black">
                 <TextTranslate text="OR" />
               </span>
-              <div className="h-0.5 w-28 bg-gradient-to-r from-[#FCC604] to-[#FCC604]"></div>
+              <div className="h-0.5 w-28 bg-gradient-to-r from-[#1EAFFE] to-[#1EAFFE]"></div>
             </div>
 
             <SelectImageFromGallery />

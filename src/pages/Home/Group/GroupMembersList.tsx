@@ -54,7 +54,7 @@ export default function GroupMembersList() {
                         }),
                       );
                     }}
-                    className="h-5 w-5 text-[#FCC604]"
+                    className="h-5 w-5 text-[#49DFF3]"
                   />
                 </div>
               </div>

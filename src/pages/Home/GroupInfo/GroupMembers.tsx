@@ -105,7 +105,7 @@ export default function GroupMembers() {
               }}
               className={`flex cursor-pointer items-center py-2`}
             >
-              <div className="relative mr-3 grid h-14 w-14 place-content-center rounded-full bg-[#FDE693] text-black 2xl:h-12 2xl:w-12">
+              <div className="relative mr-3 grid h-14 w-14 place-content-center rounded-full bg-[#49DFF3] text-black 2xl:h-12 2xl:w-12">
                 <TbUserPlus className="h-5 w-5 object-cover 2xl:h-7 2xl:w-7" />
               </div>
 
@@ -162,7 +162,7 @@ export default function GroupMembers() {
                           {member.User.bio}
                         </div>
                         {member.is_admin && (
-                          <div className="font-SourceSansPro line-clamp-1 -mt-3 items-center gap-x-1 rounded-lg bg-[#FEF4D1] px-3 py-1 text-xs text-[#717171]">
+                          <div className="font-SourceSansPro line-clamp-1 -mt-3 items-center gap-x-1 rounded-lg bg-[#C5EFF5] px-3 py-1 text-xs text-[#717171]">
                             <TextTranslate text="Group Admin" />
                           </div>
                         )}

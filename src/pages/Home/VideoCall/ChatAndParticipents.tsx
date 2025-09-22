@@ -13,7 +13,7 @@ export default function ChatAndParticipents() {
       className={` ${ViewManager.show_chat_in_call ? "translate-x-0" : "translate-x-full"} fixed left-0 z-20 h-screen w-full border border-borderColor bg-primary shadow-xl transition-all duration-300 lg:relative lg:max-h-[90dvh] lg:w-[25%] lg:translate-x-0 lg:rounded-lg`}
     >
       <div className="mb-3 flex w-full flex-col items-center gap-4 sm:mb-10 sm:justify-between">
-        <div className="mt-2 flex w-[95%] justify-start gap-4 rounded-lg bg-[#FAE390] px-2 py-1 lg:gap-6">
+        <div className="mt-2 flex w-[95%] justify-start gap-4 rounded-lg primary-gradient px-2 py-1 lg:gap-6">
           <div
             onClick={() => {
               setSelectedTab(0);

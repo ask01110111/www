@@ -26,9 +26,9 @@ export default function CallHeader() {
   }
 
   return (
-    <div className="flex h-16 w-full items-center justify-between bg-gradient-to-l from-[#FCC60480] to-[#FFEDAB80] px-4 lg:px-8">
+    <div className="flex h-16 w-full items-center justify-between bg-gradient-to-l from-[#2FAFFE80] to-[#4FAFFE80] px-4 lg:px-8">
       <img
-        src={`/CallIcons/whoxa_logo.png`}
+        src={`/CallIcons/akshar_logo.png`}
         className="h-16 w-40 object-contain"
         alt=""
       />

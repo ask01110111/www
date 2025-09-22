@@ -68,7 +68,7 @@ export default function Chat() {
                 dispatch(updateCreateGroupData({ createNewGroup: true }));
                 navigate("/add-member-to-group");
               }}
-              className="flex cursor-pointer items-center gap-1 rounded-lg bg-[#FAE390] px-2 py-1 text-sm text-black"
+              className="flex cursor-pointer items-center gap-1 rounded-lg bg-[#49DFF3] px-2 py-1 text-sm text-black"
             >
               <FiPlusSquare />
               <span>
@@ -115,7 +115,6 @@ export default function Chat() {
             </div>
           </div>
         </div>
-
         {ViewManager.showArchiveList ? (
           <ArchiveConversationList searchUser={searchUser} />
         ) : (

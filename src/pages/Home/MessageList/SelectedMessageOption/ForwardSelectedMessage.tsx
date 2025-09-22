@@ -35,7 +35,7 @@ export default function ForwardSelectedMessage() {
           );
         }}
         className={
-          "relative min-h-10 w-fit overflow-hidden rounded-lg !bg-[#FCC604] px-4 text-base text-black outline-none lg:px-9 lg:text-lg"
+          "relative min-h-10 w-fit overflow-hidden rounded-lg !bg-[#2FAFFE] px-4 text-base text-black outline-none lg:px-9 lg:text-lg"
         }
       >
         <TextTranslate text="Forward To" />

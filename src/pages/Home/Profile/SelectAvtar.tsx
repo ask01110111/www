@@ -42,7 +42,7 @@ export default function SelectAvtar() {
                           }),
                         );
                       }}
-                      className={`relative h-28 w-28 shrink-0 cursor-pointer rounded-full ${userData.avatar_id == avtar.avatar_id && "border border-[#FCC604]"} p-1`}
+                      className={`relative h-28 w-28 shrink-0 cursor-pointer rounded-full ${userData.avatar_id == avtar.avatar_id && "border border-[#49DFF3]"} p-1`}
                     >
                       <img
                         className="h-full w-full rounded-full"
@@ -54,7 +54,7 @@ export default function SelectAvtar() {
                           htmlFor="groupPhotoEdit"
                           className="absolute bottom-0 right-0 z-30 grid h-7 w-7 cursor-pointer place-content-center rounded-full bg-white"
                         >
-                          <FaCheckCircle className="text-xl text-[#FCC604]" />
+                          <FaCheckCircle className="text-xl text-[#1EAFFE]" />
                         </label>
                       )}
                     </div>

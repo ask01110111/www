@@ -132,7 +132,7 @@ export default function EnterOtp() {
                     onClick={() => {
                       navigate(-1);
                     }}
-                    className="cursor-pointer text-[#FBCA16] underline"
+                    className="cursor-pointer text-[#1EAFFE] underline"
                   >
                     Change Number
                   </div>
@@ -148,7 +148,7 @@ export default function EnterOtp() {
               setotpPerant={setotp}
               externalOtp={otp}
             />
-            {/* <div className="ml-auto mr-3 w-fit cursor-pointer text-[#FBCA16]">
+            {/* <div className="ml-auto mr-3 w-fit cursor-pointer text-[#1EAFFE]">
               Resend OTP
             </div>
             <div className="text-center text-secondary">
@@ -159,7 +159,7 @@ export default function EnterOtp() {
             <div>
               <label className="flex items-center">
                 <input
-                  className="h-4 w-4 accent-[#FCC604]"
+                  className="h-4 w-4 accent-[#1EAFFE]"
                   type="checkbox"
                   checked={rememberMe}
                   onChange={(e) => setRememberMe(e.target.checked)}

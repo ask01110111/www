@@ -93,7 +93,7 @@ export default function BlockUserList() {
                     unblockUser({ conversation_id: e?.conversation_id });
                     setSelectedConversationId(e?.conversation_id);
                   }}
-                  className={`relative ml-auto mr-3 h-9 w-28 overflow-hidden rounded-full border border-[#FCC605] px-4 text-base font-medium outline-none`}
+                  className={`relative ml-auto mr-3 h-9 w-28 overflow-hidden rounded-full border border-[#49DFF3] px-4 text-base font-medium outline-none`}
                 >
                   {(loading || isLoading) &&
                   selectedConversationId == e?.conversation_id ? (

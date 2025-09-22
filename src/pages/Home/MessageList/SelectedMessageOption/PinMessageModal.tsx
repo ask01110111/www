@@ -112,13 +112,13 @@ export default function PinMessageModal() {
           <div className="ml-auto mr-6 mt-10 flex w-[70%] gap-3">
             <button
               onClick={close}
-              className="relative h-11 w-full overflow-hidden rounded-lg border border-[#FFEDAB] !bg-transparent px-4 py-2 text-base outline-none lg:px-9 lg:text-lg"
+              className="relative h-11 w-full overflow-hidden rounded-lg border border-[#49DFF3] !bg-transparent px-4 py-2 text-base outline-none lg:px-9 lg:text-lg"
             >
               <TextTranslate text="Cancel" />
             </button>
 
             {loading ? (
-              <button className="primary-gradient relative h-11 w-full overflow-hidden rounded-lg border border-[#FFEDAB] !bg-transparent px-4 py-2 text-base outline-none lg:px-9 lg:text-lg">
+              <button className="primary-gradient relative h-11 w-full overflow-hidden rounded-lg border border-[#49DFF3] !bg-transparent px-4 py-2 text-base outline-none lg:px-9 lg:text-lg">
                 <ClipLoader size={22} />
               </button>
             ) : (

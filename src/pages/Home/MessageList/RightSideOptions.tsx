@@ -39,7 +39,7 @@ export default function RightSideOptions() {
     const result = await checkDevices(); // get fresh result immediately
 
     if (result.cameraError || result.microphoneError) {
-      navigate("/video-call"); // will show DeviceErrorPopup there
+      navigate("/video-call?callStatus=Ringing..."); // will show DeviceErrorPopup there
       return;
     }
 
@@ -52,7 +52,7 @@ export default function RightSideOptions() {
       sessionStorage.setItem("call_type", call_type);
       dispatch(updatePeerData({ room_id: resData.room_id }));
       localStorage.setItem("room_id", resData.room_id);
-      navigate("/video-call");
+      navigate("/video-call?callStatus=Ringing...");
     } catch (error) {
       console.error("Error initiating call:", error);
     }

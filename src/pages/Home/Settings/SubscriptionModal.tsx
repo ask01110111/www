@@ -48,7 +48,7 @@ const SubscriptionModal: React.FC = () => {
 
   const features = [
     "Automated Message when online and offline",
-    "Schedule Meeting, Reminder Notification and redirect to whoxa call",
+    "Schedule Meeting, Reminder Notification and redirect to Akshar call",
     "Audio Call",
     "Screen Share",
     "Audio Record",
@@ -116,7 +116,7 @@ const SubscriptionModal: React.FC = () => {
                   onClick={() => setSelectedPlan(plan.id)}
                   className={`relative cursor-pointer rounded-xl border-2 p-4 transition-all duration-200 ${
                     selectedPlan === plan.id
-                      ? " border-[#FFCC4A] "
+                      ? " border-[#49DFF3] "
                       : " "
                   }`}
                 >
@@ -134,7 +134,7 @@ const SubscriptionModal: React.FC = () => {
                         </div>
                       </div>
                     </div>
-                    <div className="text-lg font-bold text-[#FCC604] ">
+                    <div className="text-lg font-bold text-[#1EAFFE] ">
                       ${plan.total}.00
                     </div>
                   </div>

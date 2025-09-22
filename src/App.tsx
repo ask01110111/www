@@ -47,13 +47,13 @@ function App() {
       <Helmet>
         <meta property="og:locale" content="en_US" />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Whoxa web chat" />
+        <meta property="og:title" content="Akshar" />
         <meta
           property="og:description"
-          content="Boost your business with an affordable, customizable WhatsApp Web clone that enhances communication and drives growth effortlessly."
+          content="onnect with friends and family instantly. Akshar offers end-to-end encryption, lightning-fast messaging, and crystal-clear voice and video calls. Download now for free."
         />
-        <meta property="og:url" content="https://whoxachat.com/" />
-        <meta property="og:site_name" content="Whoxa web chat" />
+        <meta property="og:url" content="https://akshar.app/" />
+        <meta property="og:site_name" content="Akshar" />
         <meta
           property="og:image"
           content="https://res.cloudinary.com/primocys/image/upload/v1732606603/Chat_web_banner/Overview_kq7dcg.jpg"

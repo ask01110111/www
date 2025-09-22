@@ -221,7 +221,7 @@ export default function ReusableModal() {
                       close();
                     }
                   }}
-                  className={`relative h-11 ${MessageOptions.delete_only_from_me ? "" : "w-full"} ml-auto mr-0 min-w-fit overflow-hidden text-nowrap rounded-lg border border-[#FFEDAB] !bg-transparent px-4 py-2 text-base outline-none lg:px-9 lg:text-lg`}
+                  className={`relative h-11 ${MessageOptions.delete_only_from_me ? "" : "w-full"} ml-auto mr-0 min-w-fit overflow-hidden text-nowrap rounded-lg border border-[#49DFF3] !bg-transparent px-4 py-2 text-base outline-none lg:px-9 lg:text-lg`}
                 >
                   <div className="">
                     {MessageOptions.modalName == "delete_chat" ? (

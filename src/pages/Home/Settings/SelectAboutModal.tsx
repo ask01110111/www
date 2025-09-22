@@ -107,9 +107,9 @@ const SelectAboutModal: React.FC = () => {
                 </div>
               </div>
               <div className="max-h-96 divide-y divide-borderColor overflow-auto rounded-lg border border-borderColor">
-                {aboutOption.map((e) => {
+                {aboutOption.map((e, idx) => {
                   return (
-                    <>
+                    <React.Fragment key={idx}>
                       <div
                         onClick={() => {
                           setAbout(e);
@@ -118,14 +118,14 @@ const SelectAboutModal: React.FC = () => {
                       >
                         {e == about ? (
                           <div className="w-3">
-                            <RxRadiobutton className="text-lg text-[#FDCF29]" />
+                            <RxRadiobutton className="text-lg text-[#49DFF3]" />
                           </div>
                         ) : (
                           <div className="w-3"></div>
                         )}
                         <div className="cursor-pointer px-5 py-3">{e}</div>
                       </div>
-                    </>
+                    </React.Fragment>
                   );
                 })}
               </div>

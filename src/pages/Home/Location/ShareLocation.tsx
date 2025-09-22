@@ -109,7 +109,7 @@ export default function ShareLocation() {
   return (
     <div className="relative">
       <div className="absolute -bottom-3 left-2 w-full">
-        <div className="mx-auto flex h-14 w-[90%] items-center justify-between rounded-lg border border-[#FCC604] bg-[#FFF8E0] px-2">
+        <div className="mx-auto flex h-14 w-[90%] items-center justify-between rounded-lg border border-[#49DFF3] bg-[#FFF8E0] px-2">
           <div className="flex items-center gap-2">
             <img
               className="h-7 w-7 object-contain"

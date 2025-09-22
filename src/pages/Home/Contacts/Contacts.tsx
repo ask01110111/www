@@ -62,7 +62,7 @@ export default function Contacts() {
           }}
           className={`flex cursor-pointer items-center px-3 py-4 hover:bg-selectedChat`}
         >
-          <div className="relative mr-3 grid h-14 w-14 place-content-center rounded-full bg-[#FDE693] text-black 2xl:h-12 2xl:w-12">
+          <div className="relative mr-3 grid h-14 w-14 place-content-center rounded-full bg-[#49dff3] text-black 2xl:h-12 2xl:w-12">
             <PiUsersThree className="h-5 w-5 object-cover 2xl:h-7 2xl:w-7" />
           </div>
           {/* <img

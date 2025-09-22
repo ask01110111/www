@@ -268,7 +268,7 @@ export default function GroupInfo() {
                           {member.User.bio}
                         </div>
                         {member.is_admin && (
-                          <div className="font-SourceSansPro line-clamp-1 items-center gap-x-1 rounded-lg bg-[#FEF4D1] px-2 text-sm text-[#717171]">
+                          <div className="font-SourceSansPro line-clamp-1 items-center gap-x-1 rounded-lg bg-[#C5EFF5] px-2 text-sm text-[#717171]">
                             Group Admin
                           </div>
                         )}

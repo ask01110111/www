@@ -45,7 +45,7 @@ export default function DeleteSelectedMessage() {
           );
         }}
         className={
-          "relative h-9 w-fit overflow-hidden rounded-lg !bg-[#FCC604] px-4 text-base text-black outline-none lg:px-9 lg:text-lg"
+          "relative h-9 w-fit overflow-hidden rounded-lg !bg-[#2FAFFE] px-4 text-base text-black outline-none lg:px-9 lg:text-lg"
         }
       >
         {translate("Delete")}

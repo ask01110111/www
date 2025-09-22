@@ -36,7 +36,7 @@ export default function GroupNameInput() {
         value="Group Name"
         onChange={handleValueChange}
       /> */}
-      <div className="flex cursor-pointer items-center justify-between rounded-lg border border-borderColor px-5 py-2 2xl:py-3">
+      <div className="flex cursor-pointer bg-otherProfileSidebar items-center justify-between rounded-lg border border-borderColor px-5 py-2 2xl:py-3">
         <div className="flex items-center gap-3">
           <PiUsersThree className="text-2xl" />
           {true ? (

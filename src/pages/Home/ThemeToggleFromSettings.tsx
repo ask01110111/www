@@ -8,7 +8,7 @@ const ThemeToggleFromSettings = () => {
 
   return (
     <div
-      className="flex cursor-pointer items-center justify-between rounded-lg border border-borderColor px-5 py-2 2xl:py-3"
+      className="flex cursor-pointer bg-otherProfileSidebar items-center justify-between rounded-lg border border-borderColor px-5 py-2 2xl:py-3"
       onClick={() => {
         toggleTheme();
       }}

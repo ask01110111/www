@@ -35,7 +35,7 @@ export default function AcceptVideoCall() {
   };
 
   function acceptCall() {
-    navigate("video-call");
+    navigate("video-call?callStatus=Connecting...");
     dispatch(updateViewState({ show_accept_call_modal: false }));
     stopSound();
   }

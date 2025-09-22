@@ -116,7 +116,7 @@ export default function CreatePollModal() {
                   {options.length > 2 && (
                     <button
                       onClick={() => removePollOption(index)}
-                      className="absolute right-3 text-[#FCC604]"
+                      className="absolute right-3 text-[#1EAFFE]"
                     >
                       <IoClose className="text-xl" />
                     </button>
@@ -128,7 +128,7 @@ export default function CreatePollModal() {
               {options.length < 4 && (
                 <button
                   onClick={addPollOption}
-                  className="mt-2 px-4 text-sm text-[#FCC604]"
+                  className="mt-2 px-4 text-sm text-[#1EAFFE]"
                 >
                   + Add More Options
                 </button>
@@ -140,12 +140,12 @@ export default function CreatePollModal() {
           <div className="mx-auto my-5 flex w-[80%] gap-6">
             <button
               onClick={close}
-              className="relative h-11 w-full overflow-hidden rounded-lg border border-[#FFEDAB] !bg-transparent px-4 py-2 text-base outline-none lg:px-9 lg:text-lg"
+              className="relative h-11 w-full overflow-hidden rounded-lg border border-[#49DFF3] !bg-transparent px-4 py-2 text-base outline-none lg:px-9 lg:text-lg"
             >
               <TextTranslate text="Cancel" />
             </button>
             {loading ? (
-              <button className="primary-gradient relative h-11 w-full overflow-hidden rounded-lg border border-[#FFEDAB] !bg-transparent px-4 py-2 text-base outline-none lg:px-9 lg:text-lg">
+              <button className="primary-gradient relative h-11 w-full overflow-hidden rounded-lg border border-[#49DFF3] !bg-transparent px-4 py-2 text-base outline-none lg:px-9 lg:text-lg">
                 <ClipLoader size={22} />
               </button>
             ) : (

@@ -1,6 +1,7 @@
 import { useAppDispatch, useAppSelector } from "../../../utils/hooks";
 import { useStream } from "../../../context/StreamProvider";
 import { useEffect, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 
 export default function UserNameAndTime() {
   const { userStreams } = useStream();
@@ -14,6 +15,8 @@ export default function UserNameAndTime() {
 
   let startTime = sessionStorage.getItem("callStartTime");
 
+  const [searchParams, setSearchParams] = useSearchParams();
+  const status = searchParams.get("callStatus");
   // useEffect(() => {
   //   // Check if there's a stored start time
 
@@ -40,12 +43,18 @@ export default function UserNameAndTime() {
 
       // Only calculate elapsed time if call has actually started
       if (startTime && ConnectedUser.length >= 2) {
+        if (searchParams.get("callStatus")) {
+          const newParams = new URLSearchParams(searchParams);
+          newParams.delete("callStatus");
+          setSearchParams(newParams, { replace: true }); // ✅ update the URL
+        }
+
         setElapsedTime(Math.floor((now - Number(startTime)) / 1000));
       }
     }, 1000);
 
     return () => clearInterval(interval);
-  }, [ConnectedUser]);
+  }, [ConnectedUser, searchParams, setSearchParams]);
 
   // Convert elapsed seconds to HH:MM:SS format
   const formatTime = (seconds) => {
@@ -81,7 +90,7 @@ export default function UserNameAndTime() {
       )}
       {displayName && (
         <div className="rounded-lg bg-primary bg-opacity-60 px-4 py-1">
-          {formatTime(elapsedTime)}
+          {!status ? formatTime(elapsedTime) : status}
         </div>
       )}
     </div>

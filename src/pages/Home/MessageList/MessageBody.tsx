@@ -5,7 +5,7 @@ import ScrollToBottom, { useScrollToBottom } from "react-scroll-to-bottom";
 import { useAppDispatch, useAppSelector } from "../../../utils/hooks";
 import LoadMoreMessages from "./LoadMoreMessages";
 import OnClickScrollToBottom from "./OnClickScrollToBottom";
-import { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import scrollToMessage from "../../../utils/scrollToMessage";
 import { updateMessageOptions } from "../../../store/Slices/MessageOptionsSlice";
 
@@ -91,9 +91,9 @@ export default function MessageBody() {
       <OnClickScrollToBottom />
       <LoadMoreMessages />
       {/* <PinMessages /> */}
-      {MessageListArray.map((e) => {
+      {MessageListArray.map((e, idx) => {
         return (
-          <>
+          <React.Fragment key={idx}>
             {/* First Check if the message type is date or not if date then show date ====================================*/}
             {e.message_type == "date" ? (
               <div
@@ -119,7 +119,7 @@ export default function MessageBody() {
                 {/* )} */}
               </>
             )}
-          </>
+          </React.Fragment>
         );
       })}
     </div>

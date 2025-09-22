@@ -4,7 +4,7 @@
 
 @layer components {
   .primary-gradient {
-    @apply bg-gradient-to-b from-[#FFEDAB] to-[#FCC604] !text-black;
+    @apply bg-gradient-to-b from-[#49dff3] to-[#2faffe] !text-black;
   }
 }
 

@@ -7,7 +7,7 @@ import { updateUserData } from "../Slices/UserSlice";
 
 export const useUserProfile = () => {
   const dispatch = useDispatch();
-  const token = Cookies.get("token"); // or "whoxa_web_token" depending on what you use
+  const token = Cookies.get("token"); // or "akshar_web_token" depending on what you use
 
   return useQuery<UserDataRes, AxiosError>(
     ["user-details"],

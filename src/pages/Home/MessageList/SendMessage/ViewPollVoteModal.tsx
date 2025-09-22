@@ -103,7 +103,7 @@ export default function ViewPollVoteModal() {
                     <div className="w-full bg-transparent outline-none">
                       {option.optionText}
                     </div>
-                    <div className="text-nowrap text-[#FCC604]">
+                    <div className="text-nowrap text-[#1EAFFE]">
                       {option.PollVotes.length} Votes
                     </div>
                   </div>

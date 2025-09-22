@@ -59,7 +59,7 @@ export default function SelectedContact() {
                               }),
                             );
                           }}
-                          className="absolute -right-2 -top-0 z-30 h-5 w-5 cursor-pointer rounded-full bg-[#FCC604] text-black"
+                          className="absolute -right-2 -top-0 z-30 h-5 w-5 cursor-pointer rounded-full bg-[#2FAFFE] text-black"
                         />
                       )}
                     </div>

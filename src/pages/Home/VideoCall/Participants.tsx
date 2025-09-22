@@ -24,7 +24,7 @@ export default function Participants() {
                     </div>
                   </div>
                 </div>
-                <div className="rounded-lg bg-[#FDE693] px-3 py-1 text-black">
+                <div className="rounded-lg bg-[#49DFF3] px-3 py-1 text-black">
                   Joined
                 </div>
               </div>

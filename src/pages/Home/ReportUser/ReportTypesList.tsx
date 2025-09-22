@@ -102,7 +102,7 @@ export default function ReportTypesList() {
           onClick={() => {
             reportUser({ report_id: selectedReportId });
           }}
-          className={`h-9 min-w-60 overflow-hidden rounded-full border border-[#FCC605] px-4 text-base font-medium outline-none`}
+          className={`h-9 min-w-60 overflow-hidden rounded-full border border-[#49DFF3] px-4 text-base font-medium outline-none`}
         >
           {loading ? (
             <ClipLoader size={21} color={theme == "dark" ? "white" : "black"} />

@@ -136,7 +136,7 @@ export default function ForwardMessageConversationsList({
                       e.conversation_id,
                     )
                       ? "border-[#D6D6D6]"
-                      : "border-[#FCC605]"
+                      : "border-[#49DFF3]"
                   } px-4 text-base font-medium outline-none`}
                 >
                   {ForwardMessageData.forwarded_conversations_id.includes(

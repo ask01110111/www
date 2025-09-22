@@ -37,7 +37,7 @@ const SelectLanguageModal: React.FC = () => {
   return (
     <Dialog
       open={ViewManager.show_select_language_modal}
-      onClose={() => {}}
+      onClose={() => { }}
       className="relative z-50"
     >
       <div className="fixed inset-0 bg-black/35 backdrop-blur-sm">
@@ -70,9 +70,10 @@ const SelectLanguageModal: React.FC = () => {
               <div className="my-4 max-h-96 divide-y divide-borderColor overflow-auto rounded-lg border border-borderColor">
                 {languageListRes?.languages
                   .filter((language) => language.status == true)
-                  .map((e) => {
+                  .map((e, idx) => {
                     return (
                       <div
+                        key={idx}
                         onClick={() => {
                           setStatus_id(e.status_id);
                         }}
@@ -80,7 +81,7 @@ const SelectLanguageModal: React.FC = () => {
                       >
                         {e.status_id == status_id ? (
                           <div className="w-3">
-                            <RxRadiobutton className="text-lg text-[#FDCF29]" />
+                            <RxRadiobutton className="text-lg text-[#49DFF3]" />
                           </div>
                         ) : (
                           <div className="w-3"></div>

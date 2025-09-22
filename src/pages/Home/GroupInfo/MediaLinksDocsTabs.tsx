@@ -30,7 +30,7 @@ export default function MediaLinksDocsTabs() {
           }}
           className={`p-2 ${
             selectedTab == 0
-              ? "border-b border-[#FCC604] text-[#FCC604]"
+              ? "border-b border-[#49DFF3] text-[#49DFF3]"
               : "opacity-50"
           } ml-4 cursor-pointer text-center font-medium `}
         >
@@ -43,7 +43,7 @@ export default function MediaLinksDocsTabs() {
           }}
           className={`p-2 ${
             selectedTab == 1
-              ? "border-b border-[#FCC604] text-[#FCC604]"
+              ? "border-b border-[#49DFF3] text-[#49DFF3]"
               : "opacity-50"
           } mx-2 cursor-pointer text-center font-medium `}
         >
@@ -55,7 +55,7 @@ export default function MediaLinksDocsTabs() {
           }}
           className={`p-2 ${
             selectedTab == 2
-              ? "border-b border-[#FCC604] text-[#FCC604]"
+              ? "border-b border-[#49DFF3] text-[#49DFF3]"
               : "opacity-50"
           } mr-4 cursor-pointer text-center font-medium `}
         >

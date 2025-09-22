@@ -221,9 +221,9 @@ export default function Setting() {
           {/* Share a link ====================================================================================*/}
           <RWebShare
             data={{
-              text: "Whoxa Chat",
+              text: "Akshar",
               url: `${window.location.origin}`,
-              title: "Whoxa Chat",
+              title: "Akshar",
             }}
           >
             <ReusableProfileCard

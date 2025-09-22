@@ -15,7 +15,7 @@ export const useConversationInfo = () => {
     ["group-info", currentConversationData.conversation_id],
     async () => {
       const response = await axios.post<ConversationInfoRes>(
-        `${import.meta.env.VITE_API_URL}/get-one-to-one-media`,
+        `${import.meta.env.VITE_API_URL}get-one-to-one-media`,
         { conversation_id: currentConversationData.conversation_id },
         {
           headers: {

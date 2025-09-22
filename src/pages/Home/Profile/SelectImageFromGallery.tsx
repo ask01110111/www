@@ -37,7 +37,7 @@ export default function SelectImageFromGallery() {
               onClick={() => {
                 dispatch(updateSpesificUserData({ avatar_id: 0 }));
               }}
-              className={`relative rounded-full ${userData.avatar_id == 0 && "border border-[#FCC604]"} p-1`}
+              className={`relative rounded-full ${userData.avatar_id == 0 && "border border-[#49DFF3]"} p-1`}
             >
               {selectedFileUrl ? (
                 <LoadingSkeletonImageDynamic

@@ -105,7 +105,7 @@ const MyMessage: React.FC<MyMessageProps> = ({ messageData, image_urls }) => {
           (isMessageSelected ? (
             <FaSquareCheck
               onClick={() => dispatch(removeMessage(messageData.message_id))}
-              className="mx-5 my-auto h-5 w-5 cursor-pointer text-[#FCC604]"
+              className="mx-5 my-auto h-5 w-5 cursor-pointer text-[#49DFF3]"
             />
           ) : (
             <IoSquareOutline
